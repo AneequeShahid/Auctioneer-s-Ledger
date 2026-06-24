@@ -1,0 +1,10 @@
+# Temporary database dumps
+*.sql.gz
+*.sql.zip
+*.log
+
+# System & IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
